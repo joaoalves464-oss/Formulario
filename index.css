@@ -1,0 +1,86 @@
+header{ 
+    background-color: rgb(0, 0, 0);
+    padding: none;
+    text-align: center;
+}
+
+h2{
+    font-size: large;
+    text-align: center;
+    
+}
+img{
+    width: 180px;
+    height: 180px;
+}
+body{
+    background-color: whitesmoke;
+    margin: 0;
+    min-height: 100vh;
+    
+    
+
+}
+
+footer{
+    background-color: rgb(0, 0, 0);
+    padding: 20px;
+    text-align: center;
+    color: white;
+    margin: 0%;
+    
+    
+}
+.caixameio{
+    background-color: #2e2d2b;
+    margin: 120px;
+    border-radius: 20px;
+    color: white;
+    border: 20px solid #232220 ;
+    border-style: ridge;
+}
+.cadastro{text-align: start;}
+.cadastro .cdtb{
+   padding: 10px 10px;
+    border-radius: 1ch;
+    background-color: #252728;
+    color: white;
+     border: 2px solid rgb(255, 255, 255);
+    
+}
+.login{ 
+   text-align:  start;
+}
+.login .lgb{
+    padding: 10px 10px;
+    border-radius: 1ch;
+    background-color: #252728;
+    color: white;
+     border: 2px solid rgb(255, 255, 255);
+    
+}
+
+    
+
+.catalogo{ 
+    text-align: center;
+    
+}
+
+.catalogo .ctlgandroid{
+    padding: 10px 10px;
+    border-radius: 2cap;
+    background-color: #252728;
+    color: white;
+    border: 2.5px solid rgb(0, 0, 0);
+}
+.catalogo1 .ctlgiphone{
+    padding: 10px 10px;
+    border-radius: 2cap;
+    background-color: #252728;
+    color: white;
+    border: 2.5px solid rgb(0, 0, 0);
+}
+.catalogo1{
+    text-align: center;
+}
